@@ -5,11 +5,11 @@
 class Dnsq < Formula
   desc "A simple DNS Lookup utility"
   homepage "https://github.com/sunggun-yu/dnsq"
-  version "2.0.0"
+  version "2.0.1"
 
   on_macos do
-    url "https://github.com/sunggun-yu/dnsq/releases/download/v2.0.0/dnsq_darwin_all.tar.gz"
-    sha256 "9066881802991a1f89ebf4c53431bdf684a486d4b6e1cacdb7480a34916f90e8"
+    url "https://github.com/sunggun-yu/dnsq/releases/download/v2.0.1/dnsq_darwin_all.tar.gz"
+    sha256 "c13906e7e7d714c64e880b22777b5a415c4b4ee34c3e4b7a7ea532ad1ea41132"
 
     define_method(:install) do
       bin.install "dnsq"
@@ -18,15 +18,15 @@ class Dnsq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sunggun-yu/dnsq/releases/download/v2.0.0/dnsq_linux_amd64.tar.gz"
-      sha256 "cebe1104f73c547e40f2e097bda0fa0b73ae5516a3987f23ca300d77f6fc7b9a"
+      url "https://github.com/sunggun-yu/dnsq/releases/download/v2.0.1/dnsq_linux_amd64.tar.gz"
+      sha256 "96ee6eedfecebabc6c540ac9e94e28501e570a48f5abbab6979ef778e0c7a73e"
       define_method(:install) do
         bin.install "dnsq"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sunggun-yu/dnsq/releases/download/v2.0.0/dnsq_linux_arm64.tar.gz"
-      sha256 "dacd8079646658972cd58c2b8a260abc2fea489e31d6c8c3a4954bf2ad98c2ec"
+      url "https://github.com/sunggun-yu/dnsq/releases/download/v2.0.1/dnsq_linux_arm64.tar.gz"
+      sha256 "bd9159b430ac141cb229f493cdd30f816113eac3189f1cafb7e1b3fab3d8cedb"
       define_method(:install) do
         bin.install "dnsq"
       end
